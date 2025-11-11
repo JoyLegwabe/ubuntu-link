@@ -91,7 +91,7 @@ export default function Admin() {
                     <td style={{padding: '0.7rem'}}>{u.name}</td>
                     <td style={{padding: '0.7rem'}}>{u.email}</td>
                     <td style={{padding: '0.7rem'}}>{u.lastActive && typeof u.lastActive === 'object' && u.lastActive.seconds ? new Date(u.lastActive.seconds * 1000).toLocaleString() : u.lastActive || ''}</td>
-                    <td style={{padding: '0.7rem'}}>{u.actions.join(', ')}</td>
+                    <td style={{padding: '0.7rem'}}>{Array.isArray(u.actions) ? u.actions.join(', ') : (u.actions || '')}</td>
                   </tr>
                 ))}
               </tbody>
