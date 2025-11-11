@@ -1,0 +1,8 @@
+- [x] Project scaffold created: React + Firebase multipage app with Vite
+- [ ] Customize pages and components
+- [ ] Add Firebase integration
+- [ ] Implement job/scholarship API fetch
+- [ ] Add mentorship and resume chatbot
+- [ ] Add unemployment graph
+- [ ] Admin portal and reporting
+- [ ] Documentation and deployment
